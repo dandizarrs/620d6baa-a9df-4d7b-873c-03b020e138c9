@@ -1,0 +1,4 @@
+1776722711s 1 https://dandiarchive.s3.amazonaws.com/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/acquisition/vasculature_maps/vasmap_mp/.zarray?versionId=Rx81HIxarl4mhJyadhCjNY3DGL3PLYEm
+1776722712s 1 https://api.dandiarchive.org/api/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/files?prefix=acquisition%2Fvasculature_maps%2Fvasmap_mp%2F.zarray&download=true
+1776722712s 1 https://dandiarchive.s3.amazonaws.com/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/acquisition/vasculature_maps/vasmap_mp_rotated/.zarray?versionId=Iykd2NUMSkMX.c4BzcQJWd2KWfJJPhUl
+1776722712s 1 https://api.dandiarchive.org/api/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/files?prefix=acquisition%2Fvasculature_maps%2Fvasmap_mp_rotated%2F.zarray&download=true

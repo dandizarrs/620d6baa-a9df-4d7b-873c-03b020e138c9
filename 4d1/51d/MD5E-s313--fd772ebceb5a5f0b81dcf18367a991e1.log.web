@@ -1,0 +1,6 @@
+1776722714s 1 https://dandiarchive.s3.amazonaws.com/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/intervals/epochs/duration/.zarray?versionId=iYLCJqWkCJyvUy_dmkEYzWkWyUHlft41
+1776722714s 1 https://api.dandiarchive.org/api/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/files?prefix=intervals%2Fepochs%2Fduration%2F.zarray&download=true
+1776722714s 1 https://dandiarchive.s3.amazonaws.com/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/intervals/epochs/start_time/.zarray?versionId=HW6nnXFYag20r0FoJK18XX6UQo9ZEaTH
+1776722714s 1 https://api.dandiarchive.org/api/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/files?prefix=intervals%2Fepochs%2Fstart_time%2F.zarray&download=true
+1776722714s 1 https://dandiarchive.s3.amazonaws.com/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/intervals/epochs/stop_time/.zarray?versionId=1IfKLMmQ5eHIdovV.76TXjRFg3gUDHhD
+1776722714s 1 https://api.dandiarchive.org/api/zarr/620d6baa-a9df-4d7b-873c-03b020e138c9/files?prefix=intervals%2Fepochs%2Fstop_time%2F.zarray&download=true
